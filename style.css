@@ -1,0 +1,398 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;700&family=Montserrat:wght@400;600;700&display=swap');
+
+/* General styles */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F5F5F5;
+    color: #18373A;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Bodoni Moda', Georgia, serif;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 28px;
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 22px;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+/* Header */
+
+header {
+    background-color: #B7DFE1;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.logo {
+    font-size: 48px;
+    margin: 0;
+}
+
+.tagline {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #8A3343;
+    padding: 12px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav a[aria-current="page"] {
+    text-decoration: underline;
+}
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+    background-color: #8A3343;
+    color: white;
+    padding: 12px 24px;
+    border: 2px solid #8A3343;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    text-align: center;
+}
+
+.button:hover {
+    background-color: #682432;
+    border-color: #682432;
+}
+
+.secondary-button {
+    background-color: #F5F5F5;
+    color: #8A3343;
+}
+
+.secondary-button:hover {
+    background-color: #D8C5C8;
+    color: #18373A;
+}
+
+/* Keyboard accessibility */
+
+a:focus-visible {
+    outline: 3px solid #18373A;
+    outline-offset: 4px;
+}
+
+nav a:focus-visible {
+    outline-color: white;
+}
+
+/* Homepage hero */
+
+.hero {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 20px;
+    text-align: center;
+    align-items: center;
+}
+
+.hero h2 {
+    font-size: 36px;
+}
+
+.hero img {
+    border-radius: 8px;
+    max-height: 350px;
+    object-fit: cover;
+}
+
+.hero-text {
+    padding: 10px;
+}
+
+/* Featured burgers */
+
+.featured h2 {
+    text-align: center;
+}
+
+.burger-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.burger-card {
+    background-color: #D8C5C8;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.burger-card img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.burger-card h3 {
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #8A3343;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* Banner */
+
+.visit-banner {
+    background-color: #B7DFE1;
+    text-align: center;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+/* Page headings */
+
+.page-heading {
+    text-align: center;
+}
+
+.page-heading h2 {
+    font-size: 36px;
+}
+
+/* Menu category navigation */
+
+.category-nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #D8C5C8;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+}
+
+.category-nav a {
+    color: #18373A;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.category-nav a:hover {
+    text-decoration: underline;
+}
+
+/* Menu page */
+
+.menu-section h2 {
+    border-bottom: 2px solid #8A3343;
+    padding-bottom: 10px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.menu-item {
+    background-color: #D8C5C8;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.menu-item h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.menu-item p {
+    margin: 8px 0;
+}
+
+.menu-bottom {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* Visit Us page */
+
+.visit-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.info-card {
+    background-color: #D8C5C8;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+address {
+    font-style: normal;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th, td {
+    padding: 10px 5px;
+    border-bottom: 1px solid #8A3343;
+}
+
+th {
+    text-align: left;
+}
+
+td {
+    text-align: right;
+}
+
+.location-card {
+    text-align: center;
+}
+
+.map-container {
+    margin-bottom: 20px;
+}
+
+iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #B7DFE1;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 14px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* Desktop responsive layout */
+
+@media screen and (min-width: 768px) {
+
+    main {
+        padding: 40px;
+    }
+
+    .logo {
+        font-size: 60px;
+    }
+
+    nav ul {
+        gap: 50px;
+    }
+
+    .hero {
+        flex-direction: row;
+        text-align: left;
+    }
+
+    .hero-text {
+        width: 50%;
+    }
+
+    .hero img {
+        width: 50%;
+    }
+
+    .hero h2 {
+        font-size: 48px;
+    }
+
+    .burger-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .menu-bottom {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .visit-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    iframe {
+        height: 400px;
+    }
+
+    .page-heading h2 {
+        font-size: 48px;
+    }
+
+}
